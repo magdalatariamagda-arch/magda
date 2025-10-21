@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>შოთა რუსთაველი</title>
+  <style>
+    :root{
+      --bg:#fdf8f3; --text:#2f2f2f; --accent:#7a4b23; --accent-2:#b87d4b;
+      --card:#ffffff; --aside:#fff1e0; --shadow:rgba(0,0,0,0.1);
+      --header:#fff; --hover:#ffe7b0;
+    }
+    :root[data-theme="dark"]{
+      --bg:#0f1113; --text:#e6e6e6; --accent:#c08b55; --accent-2:#a66e3b;
+      --card:#121416; --aside:#1a1816; --shadow:rgba(0,0,0,0.6);
+      --header:#fffdf6; --hover:#ffdca8;
+    }
+    body{
+      font-family:"Sylfaen",serif;
+      background:var(--bg);
+      color:var(--text);
+      margin:0;
+      transition:.3s;
+    }
+    header{
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      color:var(--header);
+      text-align:center;
+      padding:30px;
+      position:relative;
+      box-shadow:0 3px 10px var(--shadow);
+    }
+    .theme-toggle{
+      position:absolute; right:15px; top:15px;
+      background:rgba(255,255,255,0.1);
+      color:var(--header);
+      border:none; border-radius:50px;
+      padding:8px 12px; cursor:pointer;
+      font-weight:600; transition:.3s;
+    }
+    .theme-toggle:hover{ background:rgba(255,255,255,0.25); }
+    h1{font-size:40px; margin:5px 0;}
+    h3{margin:0;}
+    nav a{
+      color:white; text-decoration:none; margin:0 10px; font-weight:700;
+    }
+    nav a:hover{color:var(--hover);}
+    section{
+      width:85%; background:var(--card);
+      margin:25px auto; padding:25px;
+      border-radius:12px;
+      box-shadow:0 4px 12px var(--shadow);
+    }
+    h2{color:var(--accent);border-bottom:2px solid var(--accent-2);}
+    p{line-height:1.8;font-size:17px;}
+    strong{color:var(--accent);}
+    span{color:var(--accent-2);font-weight:600;}
+    aside{
+      width:80%; margin:20px auto;
+      background:var(--aside);
+      border-left:6px solid var(--accent);
+      padding:20px; border-radius:10px;
+      font-style:italic; text-align:center;
+    }
+    #gallery{text-align:center;}
+    #gallery img{
+      width:260px; height:360px; object-fit:cover;
+      margin:10px; border-radius:12px;
+      box-shadow:0 6px 15px var(--shadow);
+      transition:.3s;
+    }
+    #gallery img:hover{transform:scale(1.05);}
+    footer{
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      color:white; text-align:center; padding:25px;
+    }
+    footer ul{list-style:square;text-align:left;display:inline-block;}
+    footer li{margin:5px 0;}
+  </style>
+</head>
+<body>
+  <header>
+    <button class="theme-toggle" id="toggle">🌙</button>
+    <nav>
+      <a href="#bio">ბიოგრაფია</a>
+      <a href="#gallery">გალერეა</a>
+      <a href="#works">ნამუშევრები</a>
+    </nav>
+    <h1>შოთა რუსთაველი</h1>
+    <h3>დაახლ. 1160 – 1220</h3>
+  </header>
+
+  <section id="bio">
+    <h2>ბიოგრაფია</h2>
+    <p>
+      <strong>შოთა რუსთაველი</strong> — საქართველოს ეროვნული გენიალური პოეტი, 
+      ჰუმანიზმის, თავისუფლებისა და სიყვარულის უმაღლესი იდეალების მატარებელი. 
+      დაიბადა <span>დაახლ. 1160 წელს</span> მესხეთის სოფელ რუსთავში, რის გამოც 
+      მიიღო გვარი <strong>რუსთაველი</strong>. იგი წარმოადგენდა იმ დროის განათლებული 
+      ფეოდალის ტიპს — სწავლობდა როგორც საქართველოში, ისე საბერძნეთსა და ახლო აღმოსავლეთში. 
+      იგი ფლობდა რამდენიმე ენას და იცნობდა ქრისტიანულ, ანტიკურ და აღმოსავლურ კულტურებს.
+    </p>
+    <p>
+      ახალგაზრდობაშივე მოღვაწეობდა <strong>დედოფალ თამარის</strong> კარზე ხაზინადრის თანამდებობაზე. 
+      თამარის ეპოქა იყო საქართველოს პოლიტიკური და კულტურული აყვავების პერიოდი, სადაც 
+      განსაკუთრებით გაბრწყინდა ქართული მწერლობა და ხელოვნება. სწორედ ამ ატმოსფეროში 
+      შექმნა რუსთაველმა თავისი უკვდავი პოემა — <strong>„ვეფხისტყაოსანი“</strong>.
+    </p>
+    <p>
+      „ვეფხისტყაოსანი“ მხოლოდ სასიყვარულო პოემა არ არის — იგი ადამიანის შინაგანი 
+      სიდიადის, რწმენისა და თავისუფლების მაკურთხებელი ნაწარმოებია. 
+      რუსთაველი ქადაგებს, რომ ადამიანი ფასობს არა წარმოშობით, არამედ თავისი 
+      <span>სიბრძნით, სიყვარულით და საქციელით</span>. 
+      პოემაში გაერთიანებულია ქრისტიანული სულიერება, 
+      აღმოსავლური ლირიზმი და დასავლური რაინდული ესთეტიკა.
+    </p>
+    <p>
+      ცხოვრების ბოლოს რუსთაველი წავიდა იერუსალიმში, 
+      სადაც, გადმოცემის მიხედვით, მონასტერში აღიკვეცა ბერად. 
+      დღემდე შემორჩენილია ფრესკა, რომელზეც გამოსახულია მისი სახე წარწერით: 
+      <em>“ესა შოთა რუსთაველი, მეფის თამარის მწერალი.”</em> 
+      მიიჩნევა, რომ იგი გარდაიცვალა დაახლოებით <span>1220 წელს</span>.
+    </p>
+    <p>
+      შოთა რუსთაველის შემოქმედებამ უდიდესი გავლენა მოახდინა როგორც 
+      ქართულ, ისე მსოფლიო ლიტერატურაზე. მისი პოემიდან მომდინარეობს 
+      მრავალი გამოთქმა, რომელიც დღესაც გამოიყენება ყოველდღიურ მეტყველებაში.  
+      იგი არის საქართველოს ეროვნული იდენტობის, ჰუმანიზმისა და სიბრძნის სიმბოლო.
+    </p>
+  </section>
+
+  <aside>
+    <blockquote>„რომელი სჯობს — კაცისა, თუ ძუისა — სჯობს ის, ვინც სჯობს გონებითა.“</blockquote>
+  </aside>
+
+  <section id="gallery">
+    <h2>გალერეა</h2>
+    <img src="https://uploads6.wikiart.org/images/niko-pirosmani/shota-rustaveli-1913.jpg!Large.jpg" alt="შოთა რუსთაველი ნიკო ფიროსმანის ნამუშევარში">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Shota_Rustaveli_%28Esadze%2C_1913%29_32.JPG" alt="შოთა რუსთაველის ფრესკა">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Rustaveli_miniature_17th_century_%281%29.jpg" alt="შოთა რუსთაველის მინიატურა">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Jerusalem-Monastery-of-the-Cross-689.jpg" alt="ჯვრის მონასტერი იერუსალიმში">
+  </section>
+
+  <footer id="works">
+    <h2>ცნობილი ნამუშევრები</h2>
+    <ul>
+      <li><strong>„ვეფხისტყაოსანი“</strong> — მთავარი პოემა, ქართული კულტურის საოცარი ძეგლი.</li>
+      <li><strong>„თამარის საგალობელი“</strong> — დედოფალ თამარს მიძღვნილი პოეტური ტექსტი.</li>
+      <li><strong>მცირე ლექსები და გამონათქვამები</strong> — ფილოსოფიური ფრაზები, რომლებიც ტრადიციით მას მიეწერება.</li>
+      <li><strong>ფილოსოფიური იდეები</strong> — ადამიანურ ღირსებაზე, სიყვარულსა და სიბრძნეს დაფუძნებული მსოფლმხედველობა.</li>
+      <li><strong>სიტყვიერი მემკვიდრეობა</strong> — ზეპირი თქმულებები და ციტატები რუსთაველის შესახებ.</li>
+    </ul>
+  </footer>
+
+  <script>
+    const btn=document.getElementById("toggle");
+    btn.addEventListener("click",()=>{
+      const theme=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+      document.documentElement.setAttribute("data-theme",theme==="dark"?"dark":"");
+      btn.textContent=theme==="dark"?"☀️":"🌙";
+      localStorage.setItem("theme",theme);
+    });
+    const saved=localStorage.getItem("theme");
+    if(saved==="dark"){document.documentElement.setAttribute("data-theme","dark");btn.textContent="☀️";}
+  </script>
+</body>
+</html>

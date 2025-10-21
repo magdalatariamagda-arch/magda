@@ -1,0 +1,129 @@
+body {
+  font-family: "Sylfaen", serif;
+  background-color: #fdf8f3;
+  color: #2f2f2f;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #7a4b23, #b87d4b);
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+header nav {
+  margin-bottom: 15px;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #ffe7b0;
+}
+
+h1 {
+  margin: 10px 0 5px;
+  font-size: 40px;
+}
+
+h3 {
+  margin: 0;
+  font-weight: normal;
+  font-size: 18px;
+}
+
+section {
+  padding: 25px;
+  margin: 20px auto;
+  width: 85%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #7a4b23;
+  border-bottom: 2px solid #cba77d;
+  padding-bottom: 5px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+strong {
+  color: #7a4b23;
+}
+
+span {
+  color: #a45f2c;
+  font-weight: bold;
+}
+
+aside {
+  background-color: #fff1e0;
+  margin: 20px auto;
+  width: 80%;
+  border-left: 6px solid #7a4b23;
+  padding: 20px;
+  font-style: italic;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+blockquote {
+  margin: 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+#gallery {
+  text-align: center;
+}
+
+#gallery img {
+  width: 280px;
+  height: 380px;
+  object-fit: cover;
+  margin: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+#gallery img:hover {
+  transform: scale(1.06);
+}
+
+footer {
+  background-color: #7a4b23;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+footer ul {
+  list-style-type: square;
+  text-align: left;
+  display: inline-block;
+  padding: 0;
+}
+
+footer li {
+  margin: 5px 0;
+}
+
+footer h2 {
+  color: #ffe7b0;
+}
